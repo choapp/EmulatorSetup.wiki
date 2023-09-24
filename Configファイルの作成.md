@@ -1,3 +1,5 @@
+#任意のファイル名.cfg
+
 ppc_start_resolution = "1024x768x32" 
 ppc_start_full_screen = 0
 redraw_interval_msec = 10
