@@ -1,3 +1,3 @@
 Welcome to the PearPCSetup wiki!
 
-Hello.
+このページはMac Emulator Pear PCのセットアップに関するページです。
