@@ -1,6 +1,9 @@
 #ダウンロード
 https://www.qemu.org
 
+#ドキュメント
+https://wiki.qemu.org/Documentation/Platforms/PowerPC
+
 #参考サイト
 
 -emaculation.com
