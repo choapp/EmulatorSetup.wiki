@@ -1,4 +1,4 @@
-#Pear PC
+#ダウンロード
 
 https://pearpc.sourceforge.net/getstart.html
 
