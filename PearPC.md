@@ -41,3 +41,9 @@ pci_rtl8139_mac = "AA:BB:CC:00:11:22"
 pci_usb_installed = 0
 pci_serial_installed = 0
 nvram_file = "nvram"
+
+#メモ
+
+##Mac OS X 10.0では起動しない
+
+https://www.emaculation.com/forum/viewtopic.php?t=1383
