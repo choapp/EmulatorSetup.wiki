@@ -6,8 +6,12 @@ https://pearpc.sourceforge.net/getstart.html
 
 https://choapp.github.io/Tools/2PearPC.html
 
+#起動バッチファイル作成
+##任意のファイル名.bat
 
-#Configファイルの作成
+.\ppc.exe 作成したConfigファイル名.cfg
+
+#起動Configファイルの作成
 ##任意のファイル名.cfg
 
 ppc_start_resolution = "1024x768x32" 
